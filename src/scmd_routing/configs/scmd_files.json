@@ -1,0 +1,696 @@
+{
+  "catalogues": {
+    "finalised": "https://opendata.nhsbsa.net/api/3/action/package_show?id=finalised-secondary-care-medicines-data-scmd-with-indicative-price",
+    "provisional": "https://opendata.nhsbsa.net/api/3/action/package_show?id=secondary-care-medicines-data-indicative-price"
+  },
+  "finalised": [
+    {
+      "month": "201904",
+      "resource_id": "6c27c4b7-7170-4d48-a81e-fe6e7f20cee8",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/6c27c4b7-7170-4d48-a81e-fe6e7f20cee8/download/scmd_final_201904.csv",
+      "sha256": "2326c824c784204451df7240b99d9e5c16cdde3ad3ad154eb945ecceee0f7ce6",
+      "bytes": 35967290
+    },
+    {
+      "month": "201905",
+      "resource_id": "4c669875-3108-40c7-9c8f-4e241f4aa6b1",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/4c669875-3108-40c7-9c8f-4e241f4aa6b1/download/scmd_final_201905.csv",
+      "sha256": "54649816a018784fdb9ad03d3a2c2b2efdb073febc09e93a542ab3cc07d2efff",
+      "bytes": 36228158
+    },
+    {
+      "month": "201906",
+      "resource_id": "827f38a2-299c-427d-a9b5-03dcf4281813",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/827f38a2-299c-427d-a9b5-03dcf4281813/download/scmd_final_201906.csv",
+      "sha256": "874e5413b8f97b8676b7a1063a7a5b942a1d3db79f16dbd417a6de08e5afc305",
+      "bytes": 35677876
+    },
+    {
+      "month": "201907",
+      "resource_id": "76c2f14e-db4b-4fbe-88aa-a9d8f4b87e47",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/76c2f14e-db4b-4fbe-88aa-a9d8f4b87e47/download/scmd_final_201907.csv",
+      "sha256": "89964de9792c01b0b8a6d776205cc6598242ea66134200957898f43f43d11555",
+      "bytes": 36418685
+    },
+    {
+      "month": "201908",
+      "resource_id": "fce6a18d-2bc4-4286-8441-2eee94c8b396",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/fce6a18d-2bc4-4286-8441-2eee94c8b396/download/scmd_final_201908.csv",
+      "sha256": "84d37e63af798f693a67c6a036cef7980eb27331d54aef5e2cbf7d13d79269f3",
+      "bytes": 35740603
+    },
+    {
+      "month": "201909",
+      "resource_id": "aac3aa33-91d9-42c8-a442-9ec1b91f6f33",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/aac3aa33-91d9-42c8-a442-9ec1b91f6f33/download/scmd_final_201909.csv",
+      "sha256": "bad758cde99a61fd28c34e42b63f85e0abe7c29f51bce46e72b107172581529a",
+      "bytes": 35812029
+    },
+    {
+      "month": "201910",
+      "resource_id": "36398075-4545-45cc-8a84-354d1349c42c",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/36398075-4545-45cc-8a84-354d1349c42c/download/scmd_final_201910.csv",
+      "sha256": "6f16835569b22516a5c45333950e8d452829a1d05537ffeb897a11b1e5fca806",
+      "bytes": 36427468
+    },
+    {
+      "month": "201911",
+      "resource_id": "69762871-720c-4765-89b3-25f7f729c902",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/69762871-720c-4765-89b3-25f7f729c902/download/scmd_final_201911.csv",
+      "sha256": "e11f42aef57133e89a917a24c4b53212b90aac9806174f0e99752418fac6cfed",
+      "bytes": 35914320
+    },
+    {
+      "month": "201912",
+      "resource_id": "ef4133e6-3190-41df-9b18-c045c6499fa7",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/ef4133e6-3190-41df-9b18-c045c6499fa7/download/scmd_final_201912.csv",
+      "sha256": "8a6c152d534da2088b2405091f8f9c78a5787945c63a807d5fb9c0a10e108093",
+      "bytes": 36076572
+    },
+    {
+      "month": "202001",
+      "resource_id": "44c509be-1b1f-43b1-9d95-4d4c27c7cf97",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/44c509be-1b1f-43b1-9d95-4d4c27c7cf97/download/scmd_final_202001.csv",
+      "sha256": "6287663bdf3db879ab73cd97b1ce9aa56ad4814a7c2a2da4649d7f2613eed150",
+      "bytes": 36647995
+    },
+    {
+      "month": "202002",
+      "resource_id": "c1396ac4-ab1e-4d20-b20a-638491456f3b",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/c1396ac4-ab1e-4d20-b20a-638491456f3b/download/scmd_final_202002.csv",
+      "sha256": "c41aa744608d0e232ed92d44a5371e03671b383ffdf133204e8ba77aa917a545",
+      "bytes": 35805050
+    },
+    {
+      "month": "202003",
+      "resource_id": "6d1377af-2a8d-46f2-a438-f65ffcf78b6c",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/6d1377af-2a8d-46f2-a438-f65ffcf78b6c/download/scmd_final_202003.csv",
+      "sha256": "089b6d7a384ef2af57c1e4f526ef77be64f3264d911e0c021bb2ff6c6884d5a4",
+      "bytes": 36110032
+    },
+    {
+      "month": "202004",
+      "resource_id": "1c43b748-e804-4fac-b842-5a98dd183291",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/1c43b748-e804-4fac-b842-5a98dd183291/download/scmd_final_202004.csv",
+      "sha256": "4181a49866e62f7ff9f92ce521b7524c52aefe3954c9ea4a604f8a9112f72db5",
+      "bytes": 32608831
+    },
+    {
+      "month": "202005",
+      "resource_id": "0e35a52c-26c9-4b45-9a59-b0cd2f263651",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/0e35a52c-26c9-4b45-9a59-b0cd2f263651/download/scmd_final_202005.csv",
+      "sha256": "a9c39f0e347fe0f82549ecbb2a7c42969a335178e67b3d7e835a3d168dd28414",
+      "bytes": 32607938
+    },
+    {
+      "month": "202006",
+      "resource_id": "94b892b2-0e38-42f6-a5f0-c7a348c7c079",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/94b892b2-0e38-42f6-a5f0-c7a348c7c079/download/scmd_final_202006.csv",
+      "sha256": "3d04481bdf1e609d124a13b3d2e2c24096055d081e4710de31e9cb0d57357e39",
+      "bytes": 33763538
+    },
+    {
+      "month": "202007",
+      "resource_id": "e4071bef-9126-4763-b1fc-326741d7fd00",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/e4071bef-9126-4763-b1fc-326741d7fd00/download/scmd_final_202007.csv",
+      "sha256": "f25454480223fc0bd63649b618b822c795b916e9f9ed5e24fd7be5b187980f35",
+      "bytes": 34492407
+    },
+    {
+      "month": "202008",
+      "resource_id": "b27d0db1-3c2e-4eb8-a995-b94b6561e392",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/b27d0db1-3c2e-4eb8-a995-b94b6561e392/download/scmd_final_202008.csv",
+      "sha256": "be910e2349c2a793dae435df321c9abcda625215e39811f7d932dd104df33d99",
+      "bytes": 33850170
+    },
+    {
+      "month": "202009",
+      "resource_id": "d994f055-383f-4781-bc7a-4559de18e1f9",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/d994f055-383f-4781-bc7a-4559de18e1f9/download/scmd_final_202009.csv",
+      "sha256": "9176a7d3588f7303248227b544f8482c1fcb7d7a2100a6c7d0fa3c66eb5d0d00",
+      "bytes": 34882486
+    },
+    {
+      "month": "202010",
+      "resource_id": "5e69232e-dc38-4cf1-9e00-93e1b0a78e82",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/5e69232e-dc38-4cf1-9e00-93e1b0a78e82/download/scmd_final_202010.csv",
+      "sha256": "31cedf12865b7622ea8f92181dfbb2e75dc59c3284f0a8ab40a1a4a43414a4cd",
+      "bytes": 34821200
+    },
+    {
+      "month": "202011",
+      "resource_id": "86f2b131-7b59-442e-8071-9541dd03390e",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/86f2b131-7b59-442e-8071-9541dd03390e/download/scmd_final_202011.csv",
+      "sha256": "72edd48057e46e7a17fbedc7356df21c58d4d7ba0ce770f9380272cd665106ed",
+      "bytes": 34558834
+    },
+    {
+      "month": "202012",
+      "resource_id": "b37be495-889a-4987-99db-82114112b4fd",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/b37be495-889a-4987-99db-82114112b4fd/download/scmd_final_202012.csv",
+      "sha256": "4f267299b9ec48a126afcddcc96f5450bbf7ceb342489b8d3d05e7e3353cf605",
+      "bytes": 34777531
+    },
+    {
+      "month": "202101",
+      "resource_id": "7f92d0df-6f19-4324-967a-c94e6620a063",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/7f92d0df-6f19-4324-967a-c94e6620a063/download/scmd_final_202101.csv",
+      "sha256": "1553fde69d6de0cb356d45837c5366c7285aa7b5d3d6d8a31940d02c9caed308",
+      "bytes": 34194469
+    },
+    {
+      "month": "202102",
+      "resource_id": "0e998d57-1b95-47c6-9a6c-8c7eb2d611d4",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/0e998d57-1b95-47c6-9a6c-8c7eb2d611d4/download/scmd_final_202102.csv",
+      "sha256": "9db5e21c18175d2a33550b7bed3516cfb029077140bad18ca43fc255db148175",
+      "bytes": 33915569
+    },
+    {
+      "month": "202103",
+      "resource_id": "a4c2d9e9-8c13-4b46-bbaf-9a6d75c58f2e",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a4c2d9e9-8c13-4b46-bbaf-9a6d75c58f2e/download/scmd_final_202103.csv",
+      "sha256": "f125ce9be7aa6c430eee658042f43936c856c93f99a32bfac1d6d49ae1545ed4",
+      "bytes": 35249718
+    },
+    {
+      "month": "202104",
+      "resource_id": "65f015df-ccf3-426c-8171-22fe0a611c58",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/65f015df-ccf3-426c-8171-22fe0a611c58/download/scmd_final_202104.csv",
+      "sha256": "e48f59a01f9172fa9b70c585a45eb22b460210e4dd15663f64ed301a0757d71d",
+      "bytes": 34637608
+    },
+    {
+      "month": "202105",
+      "resource_id": "957a6a17-8060-4270-b794-b2b7cfe342ba",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/957a6a17-8060-4270-b794-b2b7cfe342ba/download/scmd_final_202105.csv",
+      "sha256": "327a2803a4d94da0744e1804d3b9bcde29b733da09927be191e950a867237160",
+      "bytes": 34635757
+    },
+    {
+      "month": "202106",
+      "resource_id": "6e98d3ed-c812-4fb9-bf31-e0710ff0832b",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/6e98d3ed-c812-4fb9-bf31-e0710ff0832b/download/scmd_final_202106.csv",
+      "sha256": "49b3efd85a2ca93bcf9b82645f73214e1fcae5c9d9516e4cf1b564f225995e29",
+      "bytes": 35145559
+    },
+    {
+      "month": "202107",
+      "resource_id": "e4dbd10c-a0b7-4e5e-957b-35ae6afd11ef",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/e4dbd10c-a0b7-4e5e-957b-35ae6afd11ef/download/scmd_final_202107.csv",
+      "sha256": "25aba82c5f6a350a2c376048cf1437cb387f9aede613c48e6e6ff19ff411140d",
+      "bytes": 35095205
+    },
+    {
+      "month": "202108",
+      "resource_id": "763eef7e-9870-4b34-8ee1-6e8448fcdc6e",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/763eef7e-9870-4b34-8ee1-6e8448fcdc6e/download/scmd_final_202108.csv",
+      "sha256": "8867657bd4be390b3af63dbabbb66fac3fd6e47538479bdda4a9ba977916c492",
+      "bytes": 34550930
+    },
+    {
+      "month": "202109",
+      "resource_id": "19cec781-102f-4349-95ca-ed91a8559fce",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/19cec781-102f-4349-95ca-ed91a8559fce/download/scmd_final_202109.csv",
+      "sha256": "abb2158aadf6fd22cfa60dcfb8f01777b30ede9a5da1aebdeb3d7fafee76fe8a",
+      "bytes": 35016419
+    },
+    {
+      "month": "202110",
+      "resource_id": "a40f7899-3514-4681-83b3-b51a80f49eeb",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a40f7899-3514-4681-83b3-b51a80f49eeb/download/scmd_final_202110.csv",
+      "sha256": "c2863f3270d2f7d5b3f2c983e887f2f672f87fc1cf89d831cfdbe4a45c64e4a0",
+      "bytes": 34905494
+    },
+    {
+      "month": "202111",
+      "resource_id": "24065164-daea-4b51-9cc3-1540bf635650",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/24065164-daea-4b51-9cc3-1540bf635650/download/scmd_final_202111.csv",
+      "sha256": "488f9deaa3de5cbe92b9f0cb803daa6c4f0f6993d0ca494d5043714465881560",
+      "bytes": 35272880
+    },
+    {
+      "month": "202112",
+      "resource_id": "ad262b3f-9225-4e96-a797-7df8ccefb147",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/ad262b3f-9225-4e96-a797-7df8ccefb147/download/scmd_final_202112.csv",
+      "sha256": "a47ff93f263b71b69185b643334902554009a28c5013f4144f73e061632e2f3b",
+      "bytes": 35087677
+    },
+    {
+      "month": "202201",
+      "resource_id": "2cce4682-f8a5-4757-9024-4998a5ad8812",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/2cce4682-f8a5-4757-9024-4998a5ad8812/download/scmd_final_202201.csv",
+      "sha256": "cede35e7ef0f6306f5f2084066e7cdc04bde232b7fc145b6f0b4ffe09a381db1",
+      "bytes": 34619946
+    },
+    {
+      "month": "202202",
+      "resource_id": "a2d8769c-6892-4726-8d83-642d243ec4b4",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a2d8769c-6892-4726-8d83-642d243ec4b4/download/scmd_final_202202.csv",
+      "sha256": "25cf6cccc9a505c4aee8428d04eacdac7754ef3c445a924300c728ccdb372f81",
+      "bytes": 34458889
+    },
+    {
+      "month": "202203",
+      "resource_id": "480e4fb2-b88c-4307-b5d2-3e95f941202e",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/480e4fb2-b88c-4307-b5d2-3e95f941202e/download/scmd_final_202203.csv",
+      "sha256": "8127fa05d1d85bef8d09b3588a886543dec9fdb8e7bb6c8bf9c72a100113f9f7",
+      "bytes": 35516208
+    },
+    {
+      "month": "202204",
+      "resource_id": "b9e11bcd-ba28-4bc1-a714-d5008253e25e",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/b9e11bcd-ba28-4bc1-a714-d5008253e25e/download/scmd_final_202204.csv",
+      "sha256": "78ed71bbe805a1091bbc401e2e36fa929b2e346a132e0af71a8a959cf39a4535",
+      "bytes": 34464421
+    },
+    {
+      "month": "202205",
+      "resource_id": "3bf35959-ff99-4f8c-897c-348233e7fea6",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/3bf35959-ff99-4f8c-897c-348233e7fea6/download/scmd_final_202205.csv",
+      "sha256": "cb4255af12720546147d7a9765c36f94b5874d7852adca6963d52d24232dd27a",
+      "bytes": 35157283
+    },
+    {
+      "month": "202206",
+      "resource_id": "ddc65ee3-7897-4789-938a-5f3c631419fa",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/ddc65ee3-7897-4789-938a-5f3c631419fa/download/scmd_final_202206.csv",
+      "sha256": "d7b9a50da096d0ad7be319fc0379cdc65a0443a744759f3a588eb1d30a3b207e",
+      "bytes": 34769746
+    },
+    {
+      "month": "202207",
+      "resource_id": "560bf05e-70ea-4000-a1cb-c203393972a9",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/560bf05e-70ea-4000-a1cb-c203393972a9/download/scmd_final_202207.csv",
+      "sha256": "732c55faf5ac26bccc178a6e688085b1cecd26a94d64d12b5ad14db257f9dcd4",
+      "bytes": 34681965
+    },
+    {
+      "month": "202208",
+      "resource_id": "7bae05e3-16c3-4145-b95d-9f018409dec5",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/7bae05e3-16c3-4145-b95d-9f018409dec5/download/scmd_final_202208.csv",
+      "sha256": "c79d66e19d35bc027b445b43d3a48a20a3973e127af0f9960f43a35caccda805",
+      "bytes": 34935132
+    },
+    {
+      "month": "202209",
+      "resource_id": "b9ef67b4-2407-4b5d-8ffd-a69995a61d03",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/b9ef67b4-2407-4b5d-8ffd-a69995a61d03/download/scmd_final_202209.csv",
+      "sha256": "b91b176934abd07695f75b25e7ac7eb9b15a6bb0ad9d812455895f5a70819b62",
+      "bytes": 34901326
+    },
+    {
+      "month": "202210",
+      "resource_id": "926ff03d-90d3-4634-852e-2e487a9d9107",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/926ff03d-90d3-4634-852e-2e487a9d9107/download/scmd_final_202210.csv",
+      "sha256": "3de79d15e43986d22732051a5d7cfbdcdbc178368750dc98e402303d0e023ccc",
+      "bytes": 35017262
+    },
+    {
+      "month": "202211",
+      "resource_id": "9551341e-2000-45fb-8cf8-19d3d8be4a90",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/9551341e-2000-45fb-8cf8-19d3d8be4a90/download/scmd_final_202211.csv",
+      "sha256": "50b26539a1d91d742020bd58f558d1904a0348515a55acfed65c4931e8dfcb3c",
+      "bytes": 35346357
+    },
+    {
+      "month": "202212",
+      "resource_id": "b12d7dd1-5610-45c5-8ff0-09297f9a8648",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/b12d7dd1-5610-45c5-8ff0-09297f9a8648/download/scmd_final_202212.csv",
+      "sha256": "5e86cf0a995c4f18e2efd97470b1f8f0d1e637bd05fc4165e11dd23d85c6a3ac",
+      "bytes": 35024255
+    },
+    {
+      "month": "202301",
+      "resource_id": "c34f59a3-2cba-43c3-a782-8081cc8ac1ff",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/c34f59a3-2cba-43c3-a782-8081cc8ac1ff/download/scmd_final_202301.csv",
+      "sha256": "1c685f56564cc8fc233e85e799350191809c2bbf58019b7a81a76aa77709cdf6",
+      "bytes": 35410827
+    },
+    {
+      "month": "202302",
+      "resource_id": "577a00e1-f0ce-4ed0-a2c5-63cf0ed0442f",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/577a00e1-f0ce-4ed0-a2c5-63cf0ed0442f/download/scmd_final_202302.csv",
+      "sha256": "b8eb2b6b1dc48d8b451f5a3c615160c29662ada88b4f8cfd6099cbd7e6cb524d",
+      "bytes": 34937134
+    },
+    {
+      "month": "202303",
+      "resource_id": "34728fbd-9de9-47ae-b05b-d59ef9a04e50",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/34728fbd-9de9-47ae-b05b-d59ef9a04e50/download/scmd_final_202303.csv",
+      "sha256": "16bac316857a0bdbc753cade1daa0fa8f4ba0f8c4ae5f907a91874e418ebd761",
+      "bytes": 36041404
+    },
+    {
+      "month": "202304",
+      "resource_id": "f7103a57-868b-4af4-8e7e-52a1ed2c3bc8",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/f7103a57-868b-4af4-8e7e-52a1ed2c3bc8/download/scmd_final_202304.csv",
+      "sha256": "6238d08cb0f156bdb1b6ce34abf780980b3b987be2a4e916c9d78f2ded0523de",
+      "bytes": 34425789
+    },
+    {
+      "month": "202305",
+      "resource_id": "f8bc98cd-3306-4e50-b68a-efaf01e2f11d",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/f8bc98cd-3306-4e50-b68a-efaf01e2f11d/download/scmd_final_202305.csv",
+      "sha256": "abf7cd44f0765c16a49fe39ad2f9dfbdc16418f884a4910f8056f549efd78a0d",
+      "bytes": 35167072
+    },
+    {
+      "month": "202306",
+      "resource_id": "a249cc40-5ea7-44ee-8cf1-6aaf26eafe81",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a249cc40-5ea7-44ee-8cf1-6aaf26eafe81/download/scmd_final_202306.csv",
+      "sha256": "84cc324f0a67ad9e94d4437d94c2512bb7f23838436da2b410ce210cb7c454bf",
+      "bytes": 35380127
+    },
+    {
+      "month": "202307",
+      "resource_id": "8e76e42a-9644-4b00-9eb0-4f4a87cea925",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/8e76e42a-9644-4b00-9eb0-4f4a87cea925/download/scmd_final_202307.csv",
+      "sha256": "b49660679ee9ada195e90bdb66d379eaa4433cae629293db4f000deaa7629d91",
+      "bytes": 34959405
+    },
+    {
+      "month": "202308",
+      "resource_id": "11afb38d-b263-4679-9b6b-da2299979964",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/11afb38d-b263-4679-9b6b-da2299979964/download/scmd_final_202308.csv",
+      "sha256": "d719e521ccebb4e4aeaa05beeca0ce0f29d608435bb31b856efb6660dce44d4f",
+      "bytes": 35078210
+    },
+    {
+      "month": "202309",
+      "resource_id": "cbdf974f-efef-4cff-9125-d9181e2f23cb",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/cbdf974f-efef-4cff-9125-d9181e2f23cb/download/scmd_final_202309.csv",
+      "sha256": "cc0e6dc7f1dc795cf3d4fece2460e0a22f1fc035b1023be17b9366afedd342a2",
+      "bytes": 34907606
+    },
+    {
+      "month": "202310",
+      "resource_id": "d6661a12-6198-4af3-b720-5be53cac670a",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/d6661a12-6198-4af3-b720-5be53cac670a/download/scmd_final_202310.csv",
+      "sha256": "23d5627088de22ecdff6e4511edbd8d8f8e7eb4629c0516ba87af0b2716f737e",
+      "bytes": 35504121
+    },
+    {
+      "month": "202311",
+      "resource_id": "35e9f8d2-ef3e-4c0b-aee0-53e75ca95565",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/35e9f8d2-ef3e-4c0b-aee0-53e75ca95565/download/scmd_final_202311.csv",
+      "sha256": "f9d396a780ed36457659613843192641664e0befe5b3f84874c781db9fb22f8f",
+      "bytes": 35470081
+    },
+    {
+      "month": "202312",
+      "resource_id": "860564bc-ce59-4eca-8b5c-52372c61c05a",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/860564bc-ce59-4eca-8b5c-52372c61c05a/download/scmd_final_202312.csv",
+      "sha256": "f11e222924a779f2eb61554573fd11262173332d0121e1c27b50c2cc1465408d",
+      "bytes": 34882860
+    },
+    {
+      "month": "202401",
+      "resource_id": "a03dd57e-7a78-4322-88f1-06e866da4142",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a03dd57e-7a78-4322-88f1-06e866da4142/download/scmd_final_202401.csv",
+      "sha256": "0aa8eb3280941b8d7d16d8d853c6430ff56958bd0741035776ea821ca83c37d9",
+      "bytes": 35716838
+    },
+    {
+      "month": "202402",
+      "resource_id": "c5d04771-598a-48f4-9dc5-c125556cd985",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/c5d04771-598a-48f4-9dc5-c125556cd985/download/scmd_final_202402.csv",
+      "sha256": "6bcfc470875c34a8582080e8051b58f6f8428d7433e69c06ea4fce658768cb2b",
+      "bytes": 35295725
+    },
+    {
+      "month": "202403",
+      "resource_id": "5444a46b-0875-47a4-97e6-a254f3da47c5",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/5444a46b-0875-47a4-97e6-a254f3da47c5/download/scmd_final_202403.csv",
+      "sha256": "ecdce72757a78df0b09b546f57beba05a1e1b51a42f85dfb9da8fd93e4184794",
+      "bytes": 35467881
+    },
+    {
+      "month": "202404",
+      "resource_id": "92517cde-0195-4697-9418-01560ee5e80e",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/92517cde-0195-4697-9418-01560ee5e80e/download/scmd_final_202404.csv",
+      "sha256": "f061ff1ff173bd0f7d2e35dae79ccf1c6b6ff07d10af5e70f0c21b8519fe8455",
+      "bytes": 35489522
+    },
+    {
+      "month": "202405",
+      "resource_id": "11828cad-a853-423b-9cd4-ed161b6a59cf",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/11828cad-a853-423b-9cd4-ed161b6a59cf/download/scmd_final_202405.csv",
+      "sha256": "7bd7b78d3ef07209b7b3050157cac664e8d704e84e1e0e3f686921984d439ab5",
+      "bytes": 35597684
+    },
+    {
+      "month": "202406",
+      "resource_id": "c9949fbc-2c5c-4273-b467-3530436fa60c",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/c9949fbc-2c5c-4273-b467-3530436fa60c/download/scmd_final_202406.csv",
+      "sha256": "cf440351db4da6d853aab458f1f633185f8bef1c4f1c93158d308036cb13c137",
+      "bytes": 35184331
+    },
+    {
+      "month": "202407",
+      "resource_id": "87ad5f2b-f29a-4da6-ad2d-8391e31033d8",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/87ad5f2b-f29a-4da6-ad2d-8391e31033d8/download/scmd_final_202407.csv",
+      "sha256": "0fc93260f8dc8ac678a3c80023b22e62677ca9b5f9c67dae693c0112837d06c9",
+      "bytes": 35919132
+    },
+    {
+      "month": "202408",
+      "resource_id": "f3fe4030-3af3-424f-b0cc-7750cd90345b",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/f3fe4030-3af3-424f-b0cc-7750cd90345b/download/scmd_final_202408.csv",
+      "sha256": "3be32ba569211fddac38b13c3a116a065df9f16e4b8f9c7760bb77be56117909",
+      "bytes": 35372778
+    },
+    {
+      "month": "202409",
+      "resource_id": "11c48b38-ef57-4ddb-93cc-0d59610ead1d",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/11c48b38-ef57-4ddb-93cc-0d59610ead1d/download/scmd_final_202409.csv",
+      "sha256": "84d48982e142321432fec55c8eb9118ebcf1517c7b345795d55d72025178a1a1",
+      "bytes": 35543053
+    },
+    {
+      "month": "202410",
+      "resource_id": "88763d12-f7cb-4f61-8f69-770c9493ddde",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/88763d12-f7cb-4f61-8f69-770c9493ddde/download/scmd_final_202410.csv",
+      "sha256": "ae0c2ef1db1f175462c358a80c74793fd763f87fe54b6cdb0e60c9edd7566e1b",
+      "bytes": 36333568
+    },
+    {
+      "month": "202411",
+      "resource_id": "1a3fa595-e183-45a7-a3db-7e1c3c941fbc",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/1a3fa595-e183-45a7-a3db-7e1c3c941fbc/download/scmd_final_202411.csv",
+      "sha256": "6f223ae30c05d8cd904e4ac4e32c488f178b380213fc3e8b170474cb6bbf4667",
+      "bytes": 35918945
+    },
+    {
+      "month": "202412",
+      "resource_id": "5f834d0c-88c8-4546-a9e5-06ffbe9dd6a2",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/5f834d0c-88c8-4546-a9e5-06ffbe9dd6a2/download/scmd_final_202412.csv",
+      "sha256": "e3b6c189e4827a24f09e2f23dbb44ea6a43acdd202750f80c9567886bda480cc",
+      "bytes": 35935710
+    },
+    {
+      "month": "202501",
+      "resource_id": "5cde935b-17b6-4c6e-a2a5-bb40d0270288",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/5cde935b-17b6-4c6e-a2a5-bb40d0270288/download/scmd_final_202501.csv",
+      "sha256": "d01c395f25d2ffe088df65b467161c235d2864c4a384217888293b9497131530",
+      "bytes": 36039530
+    },
+    {
+      "month": "202502",
+      "resource_id": "b416af4e-fbb4-4bdf-92dc-a784947393ec",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/b416af4e-fbb4-4bdf-92dc-a784947393ec/download/scmd_final_202502.csv",
+      "sha256": "b9357531339c9534cc706a2f640306d36fe8556410fc39ecafe4e8d32930de05",
+      "bytes": 35095940
+    },
+    {
+      "month": "202503",
+      "resource_id": "480e886c-0546-4f97-8e24-d134235b29ef",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/480e886c-0546-4f97-8e24-d134235b29ef/download/scmd_final_202503.csv",
+      "sha256": "6c8f9eb258b40508637af5e0862901344c5b0e6aa6fab377e194ccbf173322af",
+      "bytes": 35735246
+    },
+    {
+      "month": "202504",
+      "resource_id": "a10a727b-acfe-41bd-9a29-21f63c1f592b",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a10a727b-acfe-41bd-9a29-21f63c1f592b/download/scmd_final_202504.csv",
+      "sha256": "85f55bba5c6a5fe1b3bdf6fb508da3f7730cb9d4f22ac990706bc6ab34c95dc3",
+      "bytes": 35666038
+    },
+    {
+      "month": "202505",
+      "resource_id": "3fe15b41-19dd-49f4-9a80-e268a9f5a40c",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/3fe15b41-19dd-49f4-9a80-e268a9f5a40c/download/scmd_final_202505.csv",
+      "sha256": "9902797245e4cb5bec3e4803f004807aaf860a58750ce06f61954cfd4c92c5d3",
+      "bytes": 35697181
+    },
+    {
+      "month": "202506",
+      "resource_id": "820d8017-4d2c-4df3-b185-7d78f7e07471",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/820d8017-4d2c-4df3-b185-7d78f7e07471/download/scmd_final_202506.csv",
+      "sha256": "169f41f3e8917ef64b1c55da79ff3e40ad62bbb7475530ccb2da593043773549",
+      "bytes": 35616475
+    },
+    {
+      "month": "202507",
+      "resource_id": "8ab7b0a8-9eaa-424c-a575-cd576e4beecd",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/8ab7b0a8-9eaa-424c-a575-cd576e4beecd/download/scmd_final_202507.csv",
+      "sha256": "8174d89f24182ecd7745cb06b50472af1890a58f01ff6a9b55200a3a089b4acd",
+      "bytes": 36072277
+    },
+    {
+      "month": "202508",
+      "resource_id": "bcb0933f-88d1-429e-9ee4-3a26b29b06cd",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/bcb0933f-88d1-429e-9ee4-3a26b29b06cd/download/scmd_final_202508.csv",
+      "sha256": "bf7d9d4e90698ced369fa50ce33a55dfbc8ca143c494ad8077ae523e60b13de2",
+      "bytes": 35164799
+    },
+    {
+      "month": "202509",
+      "resource_id": "7c7718b2-5e8a-4224-b102-bb649a7d4a32",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/7c7718b2-5e8a-4224-b102-bb649a7d4a32/download/scmd_final_202509.csv",
+      "sha256": "5d6ea9c47be2e5c99962f3081fa3a28a6ddcbca4cb27b1469e1dea956b20978e",
+      "bytes": 35921476
+    },
+    {
+      "month": "202510",
+      "resource_id": "0d39f680-5bc3-4ff0-8fe8-684734d1a990",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/0d39f680-5bc3-4ff0-8fe8-684734d1a990/download/scmd_final_202510.csv",
+      "sha256": "9f916369481f022571681404ffba3b83462ead5628a8910f03a6a75e08fc0c1d",
+      "bytes": 36254004
+    },
+    {
+      "month": "202511",
+      "resource_id": "fd047985-d084-4d01-81df-08a75fc9a8bd",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/fd047985-d084-4d01-81df-08a75fc9a8bd/download/scmd_final_202511.csv",
+      "sha256": "8168519685bbd94ae3466f51bae0093201b977d2464f11fc15853c1c732c20a7",
+      "bytes": 35469760
+    },
+    {
+      "month": "202512",
+      "resource_id": "a767f48b-b7c4-4609-ab74-6230ddc68f82",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/a767f48b-b7c4-4609-ab74-6230ddc68f82/download/scmd_final_202512.csv",
+      "sha256": "ac767ff2c02baf63a0990f9086c7ea8a220f9a20f97480293442f2c0f77becf3",
+      "bytes": 35990556
+    },
+    {
+      "month": "202601",
+      "resource_id": "11fcf252-7836-41a5-becf-d1080205c520",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/11fcf252-7836-41a5-becf-d1080205c520/download/scmd_final_202601.csv",
+      "sha256": "afc76b7a660e01b558af2399f0742bd203a30091d4e61c09b1370f92a36ba7d3",
+      "bytes": 35881149
+    },
+    {
+      "month": "202602",
+      "resource_id": "5a0ac934-36de-4188-aa80-62c1fcdf91ce",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/5a0ac934-36de-4188-aa80-62c1fcdf91ce/download/scmd_final_202602.csv",
+      "sha256": "b6c30bb2783d3db9df4998053785dd0691a9fda088547aa8f7cf56970c89952c",
+      "bytes": 35334354
+    },
+    {
+      "month": "202603",
+      "resource_id": "2359dce2-6c9a-4a49-9760-6a14dc3048a5",
+      "url": "https://opendata.nhsbsa.net/dataset/b63be82b-8764-484a-82a1-155b050586da/resource/2359dce2-6c9a-4a49-9760-6a14dc3048a5/download/scmd_final_202603.csv",
+      "sha256": "be6aa27d94f240f3af4167ada65d6ea61ed18eb7aaaea040163d9f90e7160b68",
+      "bytes": 36060683
+    }
+  ],
+  "provisional": [
+    {
+      "month": "202311",
+      "resource_id": "22233dc9-307b-4f78-8c5f-1a0fd0d8bae6",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/22233dc9-307b-4f78-8c5f-1a0fd0d8bae6/download/scmd_provisional_202311.csv",
+      "sha256": "e4890e35baf196ebda794fd818e00db3742c7d50f7faf72249a4138d8a72c308",
+      "bytes": 34290817
+    },
+    {
+      "month": "202312",
+      "resource_id": "e23f3262-0cd8-4c50-b28b-469d66fbf677",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/e23f3262-0cd8-4c50-b28b-469d66fbf677/download/scmd_provisional_202312.csv",
+      "sha256": "ffd5cf5fdd4499fb889db60e079e13772996cb7d875926869f10cd7f17db1e9e",
+      "bytes": 33850108
+    },
+    {
+      "month": "202401",
+      "resource_id": "062f67bf-eb8e-41e6-84e4-14a3276f1947",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/062f67bf-eb8e-41e6-84e4-14a3276f1947/download/scmd_provisional_202401.csv",
+      "sha256": "9759a96293e7721e5dbfd129ebafa75e91bae71effc8999b30a49118d6144945",
+      "bytes": 34674662
+    },
+    {
+      "month": "202402",
+      "resource_id": "eca8cd61-6afc-4571-b377-5a9c9a56c1a8",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/eca8cd61-6afc-4571-b377-5a9c9a56c1a8/download/scmd_provisional_202402.csv",
+      "sha256": "e73187cc2a0c440835aeb1bb7f155ce3ec4d043c94fd51c0ca80d6afa2c72cb2",
+      "bytes": 34152728
+    },
+    {
+      "month": "202403",
+      "resource_id": "bd34e7b2-67f9-499c-850d-39f64fa96664",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/bd34e7b2-67f9-499c-850d-39f64fa96664/download/scmd_provisional_202403.csv",
+      "sha256": "fd154f92b63cc193a35083104fec729f3e43959ebe74093aca342aab2fbf5465",
+      "bytes": 34434582
+    },
+    {
+      "month": "202404",
+      "resource_id": "b65209e0-27c0-4f28-85cf-063737fccd68",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/b65209e0-27c0-4f28-85cf-063737fccd68/download/scmd_provisional_202404.csv",
+      "sha256": "377f58d4af8b8dd875fd67ce9663116d1907a49649de4c67a02b109ef1905f9d",
+      "bytes": 34346127
+    },
+    {
+      "month": "202405",
+      "resource_id": "870576ac-8828-4a9c-bd66-6c251f64a49f",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/870576ac-8828-4a9c-bd66-6c251f64a49f/download/scmd_provisional_202405.csv",
+      "sha256": "f41782d70c29ef81772dfb9d5e934c0b7676a672bbac4a25c05ba3c38190cbb3",
+      "bytes": 34529243
+    },
+    {
+      "month": "202406",
+      "resource_id": "a39c844f-8b04-4b06-acbb-8293269e260f",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/a39c844f-8b04-4b06-acbb-8293269e260f/download/scmd_provisional_202406.csv",
+      "sha256": "242bf800beed5b5ef4ac91b54e4bcce59b1ee919491799eca18b3c35310991f8",
+      "bytes": 33957805
+    },
+    {
+      "month": "202407",
+      "resource_id": "a8bcace7-602a-4c2c-af12-be49b9763835",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/a8bcace7-602a-4c2c-af12-be49b9763835/download/scmd_provisional_202407.csv",
+      "sha256": "deeec1c0752abf7afd6cd8b4286b09ce91e6e40f6f4d88f88a9588ebe31d2fa5",
+      "bytes": 35089088
+    },
+    {
+      "month": "202408",
+      "resource_id": "a3b9e83b-4f37-4f73-9821-b8ba8cbf826b",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/a3b9e83b-4f37-4f73-9821-b8ba8cbf826b/download/scmd_provisional_202408.csv",
+      "sha256": "f6894441ede2f3500397b7a13ff1ef09a852ced6e14692703974e2a3ef671bb4",
+      "bytes": 35019887
+    },
+    {
+      "month": "202409",
+      "resource_id": "12859bea-899a-417d-b7ae-9bb5cf163d9b",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/12859bea-899a-417d-b7ae-9bb5cf163d9b/download/scmd_provisional_202409.csv",
+      "sha256": "28e10d2ef073b7fe0208974e2c2a021d9cf63c56b682439a40ab1f468c262d7b",
+      "bytes": 35256442
+    },
+    {
+      "month": "202410",
+      "resource_id": "207278a2-aa9c-45d4-a5a6-2bbf484324cb",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/207278a2-aa9c-45d4-a5a6-2bbf484324cb/download/scmd_provisional_202410.csv",
+      "sha256": "27ccbe871d31f09af24d7f5a787e76e62e579542cfe4063f4a5af855aeaf372a",
+      "bytes": 36065762
+    },
+    {
+      "month": "202411",
+      "resource_id": "6fb9c002-9513-40a0-b5aa-975b989692cd",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/6fb9c002-9513-40a0-b5aa-975b989692cd/download/scmd_provisional_202411.csv",
+      "sha256": "951c51b874cc504b768d44730adb631deb0b8982d9ae9443427460cd51ca0e3e",
+      "bytes": 35811336
+    },
+    {
+      "month": "202412",
+      "resource_id": "5e3006c1-3ef7-4122-a2aa-1bdfc4d72138",
+      "url": "https://opendata.nhsbsa.net/dataset/74f3e468-095b-44c0-b957-f3766a92514e/resource/5e3006c1-3ef7-4122-a2aa-1bdfc4d72138/download/scmd_provisional_202412.csv",
+      "sha256": "ed6d0086c22eab0685be738bf77305f6c531d42dc8b5178574aa45c8d93834e2",
+      "bytes": 35755460
+    }
+  ]
+}

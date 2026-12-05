@@ -1,0 +1,196 @@
+{
+  "model": {
+    "repository": "amazon/chronos-2",
+    "revision": "95a9710e2596287d08352589f42634fa5abdf0a7",
+    "device": "cpu",
+    "weights_sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42",
+    "config_git_blob": "f3207394965100a2aa18820b87da3d2bbad3b1f0",
+    "weight_release_date": "2025-10-30",
+    "threads": 6,
+    "batch_size": 96,
+    "context_months": 48,
+    "dtype": "float32",
+    "local_files_only": true,
+    "forecast_quantile": 0.5,
+    "cross_learning": false,
+    "trust_tree_estimators": 90,
+    "history_tree_estimators": 70,
+    "tree_seed": 42,
+    "tree_threads": 4
+  },
+  "source_files": {
+    "khan_notebook": {
+      "url": "https://static-content.springer.com/esm/art%3A10.1007%2Fs44163-026-01956-z/MediaObjects/44163_2026_1956_MOESM1_ESM.ipynb",
+      "bytes": 3814242,
+      "sha256": "6508b820cf7242592048b88153ada9837db6bb3eb7a8519a7980e47660f6a72e"
+    },
+    "chile_archive": {
+      "url": "https://zenodo.org/records/22286723/files/healthcare-4503243_ZENODO_AUDITED_UPDATE.zip?download=1",
+      "bytes": 2742430,
+      "sha256": "0cc34913bbb78ad0651c46e147d3fe5b479c436b5c40c66e2708b0ee1a2ab0dd"
+    },
+    "chronos_config": {
+      "url": "https://huggingface.co/amazon/chronos-2/resolve/95a9710e2596287d08352589f42634fa5abdf0a7/config.json",
+      "bytes": 1067,
+      "sha256": "ef1143bfdc9c0376d9a056eefca46cb4b1ec3d0ffacd541ff56feb40fb708031"
+    },
+    "chronos_weights": {
+      "url": "https://huggingface.co/amazon/chronos-2/resolve/95a9710e2596287d08352589f42634fa5abdf0a7/model.safetensors?download=true",
+      "bytes": 477930472,
+      "sha256": "ddcda3c7508bf2528087723e98a20707cc04b7f370ae275a9fd88078ddba4f42"
+    }
+  },
+  "routing_share_bps": 500,
+  "inference": {
+    "block_length": 3,
+    "draws": 10000,
+    "seed": 20261205,
+    "rng": "PCG64",
+    "interval": "95% percentile, linear quantiles",
+    "paired_units": "target_month",
+    "post_release_minimum_relative_rmsle_gain": 0.01,
+    "newey_west_lag": 2
+  },
+  "one_month": {
+    "windows": {
+      "historical": {
+        "origin_start": "202401",
+        "origin_end": "202502",
+        "target_start": "202402",
+        "target_end": "202503",
+        "fit_target_cutoff": "202401"
+      },
+      "post_release": {
+        "origin_start": "202510",
+        "origin_end": "202602",
+        "target_start": "202511",
+        "target_end": "202603",
+        "fit_target_cutoff": "202510"
+      }
+    },
+    "smearing_factors": {
+      "historical": 1.1553941037349813,
+      "post_release": 1.1553221623396013
+    },
+    "grouped_blend": {
+      "intercept": -0.009745698770277755,
+      "slopes": [
+        0.8284394904470151,
+        0.17383887286405905
+      ]
+    },
+    "ungrouped_blend": {
+      "intercept": -0.008321028423383225,
+      "slopes": [
+        0.8384957019266278,
+        0.16374451463429884
+      ]
+    },
+    "methods": [
+      "trust_lightgbm",
+      "current_issue",
+      "shifted_mean",
+      "chronos_grouped",
+      "chronos_ungrouped",
+      "history_lightgbm",
+      "blend_grouped",
+      "blend_ungrouped",
+      "volume_routed",
+      "mean_routed",
+      "naive_routed",
+      "ungrouped_routed",
+      "equal_log_average",
+      "ets_tsb",
+      "volume_routed_bias_corrected"
+    ]
+  },
+  "three_month": {
+    "windows": {
+      "historical": {
+        "origin_start": "202311",
+        "origin_end": "202412",
+        "target_start": "202402",
+        "target_end": "202503",
+        "fit_target_cutoff": "202311",
+        "last_training_origin": "202308"
+      },
+      "post_release": {
+        "origin_start": "202508",
+        "origin_end": "202512",
+        "target_start": "202511",
+        "target_end": "202603",
+        "fit_target_cutoff": "202508",
+        "last_training_origin": "202505"
+      }
+    },
+    "grouped_blend": {
+      "intercept": 0.0014189015655610149,
+      "slopes": [
+        0.8262691958086227,
+        0.17465752286313738
+      ]
+    },
+    "smearing_factor": 1.2255916070747195,
+    "calibration_targets": [
+      "202201",
+      "202311"
+    ],
+    "baseline_lags": {
+      "shifted_mean": [
+        3,
+        2,
+        1
+      ],
+      "recent_mean": [
+        2,
+        1,
+        0
+      ],
+      "seasonal_naive": [
+        9
+      ]
+    },
+    "methods": [
+      "volume_routed",
+      "trust_lightgbm",
+      "history_lightgbm",
+      "current_issue",
+      "shifted_mean",
+      "recent_mean",
+      "seasonal_naive",
+      "chronos_grouped",
+      "chronos_ungrouped",
+      "blend_grouped",
+      "mean_routed",
+      "naive_routed",
+      "equal_log_average",
+      "ets_tsb",
+      "volume_routed_bias_corrected"
+    ]
+  },
+  "benchmark_reference": {
+    "rows": 98873,
+    "metrics": {
+      "current_issue": {
+        "rmsle": 0.5599052279551876,
+        "wape": 0.11433089729127018,
+        "smape": 0.30081599259682046
+      },
+      "shifted_mean": {
+        "rmsle": 0.750319984731643,
+        "wape": 0.10817718529987488,
+        "smape": 0.3103986077297837
+      },
+      "history_lightgbm": {
+        "rmsle": 0.49895846776108044,
+        "wape": 0.5916069428465632,
+        "smape": 0.2838913419622271
+      },
+      "trust_lightgbm": {
+        "rmsle": 0.4832178716834965,
+        "wape": 0.35413391316406395,
+        "smape": 0.2752568831855152
+      }
+    }
+  }
+}

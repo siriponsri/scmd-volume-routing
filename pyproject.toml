@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools==78.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scmd-routing"
+version = "0.1.0"
+description = "Reproduce volume-based routing for national hospital medicine issue forecasts"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+dependencies = ["numpy==2.2.6", "pandas==2.2.3", "scipy==1.15.3"]
+
+[project.optional-dependencies]
+benchmark = [
+    "lightgbm==4.6.0",
+    "scikit-learn==1.6.1",
+    "statsmodels==0.14.4",
+    "joblib==1.4.2",
+    "matplotlib==3.10.1",
+    "openpyxl==3.1.5",
+    "seaborn==0.13.2",
+]
+forecast = [
+    "torch==2.8.0+cpu",
+    "chronos-forecasting==2.2.2",
+    "accelerate==1.10.1",
+    "transformers==4.56.2",
+    "huggingface-hub==0.36.2",
+    "safetensors==0.8.0",
+    "tokenizers==0.22.2",
+    "einops==0.8.2",
+]
+test = ["pytest==8.4.2"]
+
+[project.scripts]
+scmd-routing = "scmd_routing.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scmd_routing = ["configs/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
