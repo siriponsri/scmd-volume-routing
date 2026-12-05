@@ -6,8 +6,6 @@ authors:
   - given-names: Siripon
     family-names: Srihangpiboon
     orcid: https://orcid.org/0009-0001-0611-5568
-  - given-names: Tuchsanai
-    family-names: Ploysuwan
 repository-code: https://github.com/siriponsri/scmd-volume-routing
 license: Apache-2.0
 version: 0.1.0
@@ -18,6 +16,4 @@ preferred-citation:
     - given-names: Siripon
       family-names: Srihangpiboon
       orcid: https://orcid.org/0009-0001-0611-5568
-    - given-names: Tuchsanai
-      family-names: Ploysuwan
   notes: Manuscript in preparation.

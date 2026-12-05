@@ -1,12 +1,26 @@
-# Volume-based routing for monthly national hospital medicine issue forecasts in England
+<p align="center">
+  <img src="assets/logo.svg" alt="SCMD Volume Routing" width="560">
+</p>
 
-[![License Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![Python 3.12](https://img.shields.io/badge/python-3.12-blue)](https://www.python.org/downloads/)
-[![Tests](https://github.com/siriponsri/scmd-volume-routing/actions/workflows/tests.yml/badge.svg)](https://github.com/siriponsri/scmd-volume-routing/actions/workflows/tests.yml)
+<p align="center">
+  <b>Volume-based routing for monthly national hospital medicine issue forecasts in England</b>
+</p>
 
-![SCMD volume routing logo](assets/logo.svg)
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License Apache-2.0"></a>
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.12-blue" alt="Python 3.12"></a>
+  <a href="https://github.com/siriponsri/scmd-volume-routing/actions/workflows/tests.yml"><img src="https://github.com/siriponsri/scmd-volume-routing/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <img src="https://img.shields.io/badge/status-manuscript%20in%20preparation-orange" alt="Status: manuscript in preparation">
+</p>
 
-This repository reproduces the one- and three-month forecasts in Paper 1.1, a study of national hospital medicine issues in England. It compares a fixed rule that routes high-volume product-unit series to Chronos-2 against matched LightGBM, calendar, statistical and forecast-combination controls on NHSBSA Secondary Care Medicines Data (SCMD). It contains code, frozen settings and aggregate results. Public inputs are downloaded and verified on demand.
+This repository reproduces the one- and three-month forecasts reported in the accompanying manuscript, a study of national hospital medicine issues in England. A single rule, selected on development data and frozen before testing, routes the highest-volume 5% of product-unit series to a pretrained Chronos-2 forecast and blends Chronos-2 with LightGBM elsewhere. It is compared with matched LightGBM, calendar, statistical and forecast-combination controls on NHSBSA Secondary Care Medicines Data (SCMD), including the published reference scores of Khan et al. (2026). The repository contains code, frozen settings and aggregate results. Public inputs are downloaded and verified on demand.
+
+**Highlights**
+
+- Beats both published reference methods on their own metrics in the published test window, with paired 95% intervals below zero.
+- Keeps the same direction after the pretrained weights were released, at one and three months ahead.
+- Under-forecasts total volume by 0.6% to 2.5% across the four evaluations, compared with 24% to 26% for the tree reference.
+- Reports its limits plainly: the short post-release window, data vintage and cost-weighted results.
 
 ## Key results
 
@@ -78,7 +92,7 @@ Allow about 4 GB for downloads over the network and several additional GB of fre
 
 ## Citation and acknowledgements
 
-Cite Siripon Srihangpiboon and Tuchsanai Ploysuwan, *Volume-based routing for monthly national hospital medicine issue forecasts in England*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff).
+Cite Siripon Srihangpiboon et al., *Volume-based routing for monthly national hospital medicine issue forecasts in England*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff).
 
 We thank Khan, Tahsin and Mamun (2026) for publishing the SCMD benchmark and its reproducibility supplement. [Discover Artificial Intelligence](https://doi.org/10.1007/s44163-026-01956-z).
 

@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="pt pd">
+  <title id="pt">Forecasting and evaluation pipeline</title>
+  <desc id="pd">Public SCMD files are aggregated into national product-unit series. At each forecast origin the top 5% of series by current-month volume receive a grouped Chronos-2 median; the rest receive a log-space blend of LightGBM and Chronos-2. Forecasts one and three months ahead are scored on matched rows against published references, with the rule frozen on development data before two held windows.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5B6B7C"/>
+    </marker>
+    <marker id="arrHot" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#D9901A"/>
+    </marker>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#1A7F8E"/>
+    </marker>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F2A44" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+  <style>
+    .t  { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #0F2A44; }
+    .h  { font-size: 15px; font-weight: 700; }
+    .b  { font-size: 13px; fill: #3E5062; }
+    .k  { font-size: 11.5px; font-weight: 700; letter-spacing: 1.2px; fill: #7A8A9A; }
+    .w  { fill: #FFFFFF; }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="640" rx="24" fill="#F7F9FC"/>
+  <text class="t" x="40" y="48" font-size="22" font-weight="700">How a forecast is produced and scored</text>
+  <text class="t b" x="40" y="72">One rule, frozen before testing, applied at every forecast origin</text>
+
+  <!-- stage labels -->
+  <text class="t k" x="40"  y="112">1  DATA</text>
+  <text class="t k" x="268" y="112">2  PANEL</text>
+  <text class="t k" x="496" y="112">3  RANK</text>
+  <text class="t k" x="736" y="112">4  ROUTE</text>
+  <text class="t k" x="1000" y="112">5  FORECAST</text>
+
+  <!-- 1 data -->
+  <g filter="url(#sh)">
+    <rect x="40" y="124" width="196" height="132" rx="14" fill="#FFFFFF" stroke="#D5DEE8"/>
+  </g>
+  <rect x="40" y="124" width="196" height="6" rx="3" fill="#0F4C81"/>
+  <text class="t h" x="56" y="156">NHSBSA SCMD</text>
+  <text class="t b" x="56" y="182">84 monthly public files</text>
+  <text class="t b" x="56" y="202">Apr 2019 to Mar 2026</text>
+  <text class="t b" x="56" y="222">Checked by SHA-256</text>
+  <text class="t b" x="56" y="242">No data in this repo</text>
+
+  <!-- 2 panel -->
+  <g filter="url(#sh)">
+    <rect x="268" y="124" width="196" height="132" rx="14" fill="#FFFFFF" stroke="#D5DEE8"/>
+  </g>
+  <rect x="268" y="124" width="196" height="6" rx="3" fill="#0F4C81"/>
+  <text class="t h" x="284" y="156">Benchmark panel</text>
+  <text class="t b" x="284" y="182">Positive quantity and cost</text>
+  <text class="t b" x="284" y="202">Product × recorded unit</text>
+  <text class="t b" x="284" y="222">National monthly totals</text>
+  <text class="t b" x="284" y="242">Matches the reference</text>
+
+  <!-- 3 rank -->
+  <g filter="url(#sh)">
+    <rect x="496" y="124" width="196" height="132" rx="14" fill="#FFFFFF" stroke="#D5DEE8"/>
+  </g>
+  <rect x="496" y="124" width="196" height="6" rx="3" fill="#0F4C81"/>
+  <text class="t h" x="512" y="156">Rank at origin t</text>
+  <text class="t b" x="512" y="182">Series issued in month t</text>
+  <text class="t b" x="512" y="202">Sorted by volume in t</text>
+  <text class="t b" x="512" y="222">Top 5% (rounded up)</text>
+  <text class="t b" x="512" y="242">get the separate route</text>
+
+  <!-- arrows 1 -> 2 -> 3 -->
+  <line x1="238" y1="190" x2="264" y2="190" stroke="#5B6B7C" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="466" y1="190" x2="492" y2="190" stroke="#5B6B7C" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- 4 routes -->
+  <g filter="url(#sh)">
+    <rect x="736" y="124" width="232" height="112" rx="14" fill="#FFF7E8" stroke="#F0C774"/>
+  </g>
+  <text class="t h" x="752" y="152">High-volume route, top 5%</text>
+  <text class="t b" x="752" y="178">Chronos-2 median forecast</text>
+  <text class="t b" x="752" y="198">Series grouped by recorded</text>
+  <text class="t b" x="752" y="218">unit and main issuing trust</text>
+
+  <g filter="url(#sh)">
+    <rect x="736" y="256" width="232" height="132" rx="14" fill="#E9F5F6" stroke="#8CC7CF"/>
+  </g>
+  <text class="t h" x="752" y="284">All other series, 95%</text>
+  <text class="t b" x="752" y="310">Blend on the log scale of</text>
+  <text class="t b" x="752" y="330">LightGBM with trust features</text>
+  <text class="t b" x="752" y="350">and the Chronos-2 median</text>
+  <text class="t b" x="752" y="370">Weights fitted on 2022 to 2023</text>
+
+  <!-- split arrows from rank -->
+  <path d="M694 168 C712 168, 712 168, 732 168" fill="none" stroke="#D9901A" stroke-width="2.4" marker-end="url(#arrHot)"/>
+  <path d="M694 214 C716 214, 712 318, 732 318" fill="none" stroke="#1A7F8E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+
+  <!-- 5 forecast -->
+  <g filter="url(#sh)">
+    <rect x="1000" y="124" width="160" height="264" rx="14" fill="#FFFFFF" stroke="#D5DEE8"/>
+  </g>
+  <rect x="1000" y="124" width="160" height="6" rx="3" fill="#0F4C81"/>
+  <text class="t h" x="1016" y="156">Forecast</text>
+  <text class="t b" x="1016" y="186" font-weight="700" style="fill:#0F2A44">1 month ahead</text>
+  <text class="t b" x="1016" y="206">Published benchmark</text>
+  <text class="t b" x="1016" y="226">target</text>
+  <text class="t b" x="1016" y="268" font-weight="700" style="fill:#0F2A44">3 months ahead</text>
+  <text class="t b" x="1016" y="288">Usable lead time,</text>
+  <text class="t b" x="1016" y="308">given the two-month</text>
+  <text class="t b" x="1016" y="328">publication lag</text>
+  <line x1="1016" y1="244" x2="1144" y2="244" stroke="#E3E9F0" stroke-width="1.5"/>
+
+  <line x1="970" y1="180" x2="996" y2="180" stroke="#D9901A" stroke-width="2.4" marker-end="url(#arrHot)"/>
+  <line x1="970" y1="322" x2="996" y2="322" stroke="#1A7F8E" stroke-width="2.4" marker-end="url(#arrTeal)"/>
+
+  <!-- evaluation band -->
+  <text class="t k" x="40" y="430">6  EVALUATE</text>
+  <g filter="url(#sh)">
+    <rect x="40" y="442" width="1120" height="74" rx="14" fill="#0F2A44"/>
+  </g>
+  <text class="t h w" x="64" y="472">Same rows for every method</text>
+  <text class="t b w" x="64" y="496" style="fill:#C9D6E3">Series issued at origin and target</text>
+  <text class="t h w" x="350" y="472">RMSLE vs LightGBM</text>
+  <text class="t b w" x="350" y="496" style="fill:#C9D6E3">Primary, log-scale accuracy</text>
+  <text class="t h w" x="590" y="472">WAPE vs 3-month mean</text>
+  <text class="t b w" x="590" y="496" style="fill:#C9D6E3">Pooled volume accuracy</text>
+  <text class="t h w" x="842" y="472">Paired uncertainty</text>
+  <text class="t b w" x="842" y="496" style="fill:#C9D6E3">Month-block bootstrap, Diebold-Mariano</text>
+  <line x1="330" y1="458" x2="330" y2="502" stroke="#3A5470" stroke-width="1.5"/>
+  <line x1="570" y1="458" x2="570" y2="502" stroke="#3A5470" stroke-width="1.5"/>
+  <line x1="822" y1="458" x2="822" y2="502" stroke="#3A5470" stroke-width="1.5"/>
+
+  <!-- timeline -->
+  <line x1="60" y1="578" x2="1140" y2="578" stroke="#C3CFDB" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="160" cy="578" r="8" fill="#7A8A9A"/>
+  <circle cx="560" cy="578" r="8" fill="#0F4C81"/>
+  <circle cx="960" cy="578" r="8" fill="#1A7F8E"/>
+  <text class="t h" x="160" y="560" text-anchor="middle" font-size="14">Development, 2022 to 2023</text>
+  <text class="t b" x="160" y="606" text-anchor="middle">Rule selected, then frozen</text>
+  <text class="t h" x="560" y="560" text-anchor="middle" font-size="14">Historical test, Feb 2024 to Mar 2025</text>
+  <text class="t b" x="560" y="606" text-anchor="middle">Window of the published benchmark</text>
+  <text class="t h" x="960" y="560" text-anchor="middle" font-size="14">Post-release test, Nov 2025 to Mar 2026</text>
+  <text class="t b" x="960" y="606" text-anchor="middle">After the Chronos-2 weights were released</text>
+</svg>
