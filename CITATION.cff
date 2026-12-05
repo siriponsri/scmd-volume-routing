@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the repository and the manuscript in preparation.
+title: Volume-based routing for monthly national hospital medicine issue forecasts in England
+type: software
+authors:
+  - given-names: Siripon
+    family-names: Srihangpiboon
+    orcid: https://orcid.org/0009-0001-0611-5568
+  - given-names: Tuchsanai
+    family-names: Ploysuwan
+repository-code: https://github.com/siriponsri/scmd-volume-routing
+license: Apache-2.0
+version: 0.1.0
+preferred-citation:
+  type: unpublished
+  title: Volume-based routing for monthly national hospital medicine issue forecasts in England
+  authors:
+    - given-names: Siripon
+      family-names: Srihangpiboon
+      orcid: https://orcid.org/0009-0001-0611-5568
+    - given-names: Tuchsanai
+      family-names: Ploysuwan
+  notes: Manuscript in preparation.

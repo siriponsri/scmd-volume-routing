@@ -1,0 +1,3 @@
+vintage,common_scored_rows,rmsle_vs_trust_lightgbm,wape_vs_shifted_mean
+final,97450,-0.007824205876255763,-0.008283710888209964
+mixed,97450,-0.00957977366433549,-0.0003839477475623132

@@ -1,0 +1,240 @@
+{
+  "scope": "Exploratory mixed-vintage origin-only swap with finalised targets.",
+  "as_issued_verified": false,
+  "eligible": {
+    "final": 104079,
+    "mixed": 103806,
+    "common": 103139,
+    "lost": 940,
+    "added": 667
+  },
+  "scored": {
+    "final": 98043,
+    "mixed": 97578,
+    "common": 97450,
+    "lost": 593,
+    "added": 128
+  },
+  "paired": {
+    "rows": 97450,
+    "final": {
+      "volume_routed": {
+        "rows": 97450,
+        "rmsle": 0.5389042168816371,
+        "wape": 0.1063976821175213,
+        "smape": 0.29252199752061714,
+        "signed_bias": -0.024660749046579392,
+        "cost_weighted_wape": 0.1370559053268209,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "trust_lightgbm": {
+        "rows": 97450,
+        "rmsle": 0.5467284227578929,
+        "wape": 0.36471221562199724,
+        "smape": 0.3027055171435152,
+        "signed_bias": -0.2508350940641925,
+        "cost_weighted_wape": 0.16700411143318655,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "history_lightgbm": {
+        "rows": 97450,
+        "rmsle": 0.561574174903837,
+        "wape": 0.5998445794225075,
+        "smape": 0.30958209212342347,
+        "signed_bias": -0.4137645459382471,
+        "cost_weighted_wape": 0.18799035903336217,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "current_issue": {
+        "rows": 97450,
+        "rmsle": 0.6201061804719529,
+        "wape": 0.11710846452602114,
+        "smape": 0.3237157342748825,
+        "signed_bias": 0.0006626481012276921,
+        "cost_weighted_wape": 0.13213896864750663,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "shifted_mean": {
+        "rows": 97450,
+        "rmsle": 0.6950595619048592,
+        "wape": 0.11468139300573127,
+        "smape": 0.3256181217547607,
+        "signed_bias": -0.010626782639524721,
+        "cost_weighted_wape": 0.1513277437086805,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "recent_mean": {
+        "rows": 97450,
+        "rmsle": 0.5830336665096091,
+        "wape": 0.11068071722802926,
+        "smape": 0.3044497685506508,
+        "signed_bias": -0.0045216798670106775,
+        "cost_weighted_wape": 0.13739187933152164,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "seasonal_naive": {
+        "rows": 97450,
+        "rmsle": 1.142688901648297,
+        "wape": 0.15275683368434967,
+        "smape": 0.4395759294137067,
+        "signed_bias": -0.03499515604173553,
+        "cost_weighted_wape": 0.23908765790136247,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      }
+    },
+    "mixed": {
+      "volume_routed": {
+        "rows": 97450,
+        "rmsle": 0.5565359572473263,
+        "wape": 0.1143537332195709,
+        "smape": 0.30097453890043785,
+        "signed_bias": -0.03299397578402899,
+        "cost_weighted_wape": 0.16204854784602202,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "trust_lightgbm": {
+        "rows": 97450,
+        "rmsle": 0.5661157309116618,
+        "wape": 0.36997059406011346,
+        "smape": 0.31183379276430334,
+        "signed_bias": -0.2513950552596229,
+        "cost_weighted_wape": 0.19279206283476957,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "history_lightgbm": {
+        "rows": 97450,
+        "rmsle": 0.5763184467538559,
+        "wape": 0.6028446101081656,
+        "smape": 0.3178016016481737,
+        "signed_bias": -0.418168476237241,
+        "cost_weighted_wape": 0.21007448235916293,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "current_issue": {
+        "rows": 97450,
+        "rmsle": 0.6641056446625871,
+        "wape": 0.1405714307952687,
+        "smape": 0.344007496039647,
+        "signed_bias": -0.005449795741671088,
+        "cost_weighted_wape": 0.18281576494832605,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "shifted_mean": {
+        "rows": 97450,
+        "rmsle": 0.6961169337907899,
+        "wape": 0.11473768096713322,
+        "smape": 0.32580692303272174,
+        "signed_bias": -0.0106817516282205,
+        "cost_weighted_wape": 0.15371406068249602,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "recent_mean": {
+        "rows": 97450,
+        "rmsle": 0.5941138438524156,
+        "wape": 0.11634577876071721,
+        "smape": 0.3097327603485459,
+        "signed_bias": -0.006580289499281484,
+        "cost_weighted_wape": 0.14939883494447892,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      },
+      "seasonal_naive": {
+        "rows": 97450,
+        "rmsle": 1.1464255081298145,
+        "wape": 0.15311255872947488,
+        "smape": 0.44043540451352087,
+        "signed_bias": -0.035109755940436416,
+        "cost_weighted_wape": 0.25119399592799974,
+        "cost_weighted_rows": 97450,
+        "actual_quantity": 24120670972.099995,
+        "cost_weighted_actual_quantity": 26324497383.467056
+      }
+    },
+    "mixed_minus_final": {
+      "volume_routed": {
+        "rmsle": 0.017631740365689152,
+        "wape": 0.007956051102049597,
+        "smape": 0.00845254137982071,
+        "signed_bias": -0.008333226737449597,
+        "cost_weighted_wape": 0.024992642519201108
+      },
+      "trust_lightgbm": {
+        "rmsle": 0.01938730815376888,
+        "wape": 0.005258378438116218,
+        "smape": 0.009128275620788162,
+        "signed_bias": -0.0005599611954303918,
+        "cost_weighted_wape": 0.02578795140158302
+      },
+      "history_lightgbm": {
+        "rmsle": 0.01474427185001892,
+        "wape": 0.0030000306856581282,
+        "smape": 0.008219509524750257,
+        "signed_bias": -0.004403930298993941,
+        "cost_weighted_wape": 0.02208412332580076
+      },
+      "current_issue": {
+        "rmsle": 0.043999464190634274,
+        "wape": 0.02346296626924757,
+        "smape": 0.020291761764764493,
+        "signed_bias": -0.00611244384289878,
+        "cost_weighted_wape": 0.05067679630081942
+      },
+      "shifted_mean": {
+        "rmsle": 0.0010573718859306913,
+        "wape": 5.628796140194625e-05,
+        "smape": 0.00018880127796105928,
+        "signed_bias": -5.496898869577875e-05,
+        "cost_weighted_wape": 0.0023863169738155277
+      },
+      "recent_mean": {
+        "rmsle": 0.01108017734280653,
+        "wape": 0.005665061532687948,
+        "smape": 0.005282991797895098,
+        "signed_bias": -0.0020586096322708063,
+        "cost_weighted_wape": 0.012006955612957282
+      },
+      "seasonal_naive": {
+        "rmsle": 0.0037366064815174127,
+        "wape": 0.0003557250451252103,
+        "smape": 0.0008594750998141554,
+        "signed_bias": -0.0001145998987008845,
+        "cost_weighted_wape": 0.01210633802663727
+      }
+    },
+    "challenger_minus_reference": {
+      "final": {
+        "rmsle_vs_trust_lightgbm": -0.007824205876255763,
+        "wape_vs_shifted_mean": -0.008283710888209964
+      },
+      "mixed": {
+        "rmsle_vs_trust_lightgbm": -0.00957977366433549,
+        "wape_vs_shifted_mean": -0.0003839477475623132
+      }
+    }
+  }
+}
