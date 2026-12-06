@@ -25,12 +25,12 @@ def save_report(path, report):
 
 
 def fetch_inputs(args, config):
-    if args.scope in ("all", "benchmark", "historical"):
-        end = "202603" if args.scope == "all" else "202503"
+    if args.scope in ("all", "benchmark", "historical", "horizon"):
+        end = "202603" if args.scope in ("all", "horizon") else "202503"
         scmd_inputs(args.data, "finalised", end, fetch=True)
-    if args.scope in ("all", "benchmark", "historical"):
+    if args.scope in ("all", "benchmark", "historical", "horizon"):
         asset(args.data, config, "khan_notebook", fetch=True)
-    if args.scope in ("all", "historical"):
+    if args.scope in ("all", "historical", "horizon"):
         asset(args.data, config, "chronos_config", fetch=True)
         asset(args.data, config, "chronos_weights", fetch=True)
     if args.scope in ("all", "mixed-vintage"):
@@ -46,7 +46,8 @@ def make_parser():
     parser.add_argument("--outputs", type=Path, default=Path("outputs"))
     commands = parser.add_subparsers(dest="command", required=True)
     fetch = commands.add_parser("fetch", help="Download and verify public inputs")
-    fetch.add_argument("--scope", choices=("all", "benchmark", "historical", "mixed-vintage", "chile"), default="all")
+    fetch.add_argument("--scope", choices=("all", "benchmark", "historical", "mixed-vintage", "chile", "horizon"),
+                       default="all")
     commands.add_parser("reproduce-benchmark", help="Recompute the four matched SCMD reference models")
     commands.add_parser("reproduce-chile", help="Recompute the Chile reference table")
     run = commands.add_parser("run", help="Recompute the study forecasts and paired comparisons")
@@ -55,6 +56,12 @@ def make_parser():
     run.add_argument("--mixed-vintage", action="store_true", help="Also swap historical three-month origin vintages")
     report = commands.add_parser("report", help="Print the checked-in aggregate comparison table")
     report.add_argument("--results", type=Path, default=Path("results"))
+    horizon = commands.add_parser("horizon", help="Reproduce the longer-horizon study")
+    horizon_commands = horizon.add_subparsers(dest="horizon_command", required=True)
+    horizon_run = horizon_commands.add_parser("run", help="Replay one or both target windows on CPU")
+    horizon_run.add_argument("--window", choices=("A", "B", "both"), default="both")
+    horizon_report = horizon_commands.add_parser("report", help="Print archived or recomputed aggregate results")
+    horizon_report.add_argument("--results", type=Path, default=Path("results/horizon"))
     return parser
 
 
@@ -74,6 +81,11 @@ def main():
     if args.command == "report":
         print_results(args.results)
         return 0
+    if args.command == "horizon" and args.horizon_command == "report":
+        from .horizon.reproduction import print_report
+
+        print_report(args.results)
+        return 0
     config = read_config("protocol")
     if args.command == "fetch":
         fetch_inputs(args, config)
@@ -84,6 +96,14 @@ def main():
         # The downloaded benchmark programs are executed only after digest checks.
         # Isolated mode also excludes the working directory from their import path.
         return subprocess.run([sys.executable, "-I", "-m", "scmd_routing.cli", *sys.argv[1:]]).returncode
+
+    if args.command == "horizon":
+        from .horizon.reproduction import run, write_tables
+
+        output = args.outputs / f"horizon-{args.window}"
+        write_tables(output, run(args.data, args.window))
+        print(output)
+        return 0
 
     from .benchmark import reproduce_chile, reproduce_scmd
 

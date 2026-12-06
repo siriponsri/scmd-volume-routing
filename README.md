@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Volume-based routing for monthly national hospital medicine issue forecasts in England</b>
+  <b>Forecast horizons, prediction intervals and volume routing for national hospital medicine issues in England</b>
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <img src="https://img.shields.io/badge/status-manuscript%20in%20preparation-orange" alt="Status: manuscript in preparation">
 </p>
 
-This repository reproduces the one- and three-month forecasts reported in the accompanying manuscript, a study of national hospital medicine issues in England. A single rule, selected on development data and frozen before testing, routes the highest-volume 5% of product-unit series to a pretrained Chronos-2 forecast and blends Chronos-2 with LightGBM elsewhere. It is compared with matched LightGBM, calendar, statistical and forecast-combination controls on NHSBSA Secondary Care Medicines Data (SCMD), including the published reference scores of Khan et al. (2026). The repository contains code, frozen settings and aggregate results. Public inputs are downloaded and verified on demand.
+This repository contains two evaluations of national hospital medicine issues in England. The longer-horizon study compares probabilistic forecasts, point accuracy and annual persistence on NHSBSA Secondary Care Medicines Data (SCMD). The one- and three-month study tests a rule that routes the highest-volume 5% of product-unit series to pretrained Chronos-2 and blends Chronos-2 with LightGBM elsewhere. Its controls include the published reference methods of Khan et al. (2026). Both studies provide code, frozen settings and aggregate results. Public inputs are downloaded and verified on demand.
 
 **Highlights**
 
@@ -83,16 +83,37 @@ Run the commands from the repository root. Inputs go in `data/` and computed agg
 
 Allow about 4 GB for downloads over the network and several additional GB of free disk space for aggregation. On a six-thread laptop CPU, budget roughly 5 to 25 minutes for the SCMD benchmark after download, 30 to 75 minutes for both one-month windows, 60 to 100 minutes for both three-month windows with the sensitivity, and several minutes for Chile. These planning estimates depend on disk, CPU and network speed. The original full three-month CPU run took about 75 minutes. The offline test suite uses small fixtures and completes in seconds.
 
+## Longer-horizon study
+
+This study asks how far ahead forecasts retain point accuracy and useful prediction intervals, and whether they estimate the probability that recorded issues persist. It compares univariate Chronos-2 with last-month naive, seasonal naive and damped ETS on the same origin-eligible product-unit pairs in Window A (February 2024 to January 2025) and Window B (February 2025 to March 2026). The one- and three-month tables also include grouped Chronos-2 and the volume-routed comparator. Both windows use revised finalised files. Decisions before 30 October 2025 precede publication of the Chronos-2 weights.
+
+The interval grid is 1, 3, 6, 9 and 12 months from the latest observation. The decision falls at the end of the second month after that observation, so these are −1, 1, 4, 7 and 10 months from the decision month. At the one-month horizon, the target has already elapsed at issuance. Point scoring adds observation horizons of 18, 24, 30 and 36 months, equivalent to 16, 22, 28 and 34 months from the decision month.
+
+Intervals use horizon-specific split conformal adjustments. A development label must end by January 2024 and at least two calendar months before the decision month. A useful 80% interval requires at least six matched dates, 75% to 85% coverage and a lower interval score than both recalibrated naive controls. The point table reports the 1% margin against both naive controls and against all three controls. The coverage-eligible ranking applies the same coverage criterion to every arm before comparing interval scores.
+
+The annual event is that issue volume in the first 12 complete months after the decision reaches at least 80% of the total in the last 12 observed months. The annual target spans months 3 through 14 from the latest observation. Issued probabilities use mature development errors for whole-year totals at each decision. The post-hoc isotonic diagnostic uses a fixed fit over the development period, which includes outcomes that matured after some historical decisions. The annual table reports Brier scores for both estimates. The cost table reports pinball loss in recorded units and with origin-month indicative price weighting for critical ratios 0.50 to 0.95 at observation horizons of 3, 6 and 12 months. The ratios describe relative error costs.
+
+```sh
+scmd-routing horizon report
+scmd-routing fetch --scope horizon
+scmd-routing horizon run --window both
+scmd-routing horizon report --results outputs/horizon-both
+```
+
+The first command reads the [archived aggregate tables](results/horizon/). Install the `benchmark` and `forecast` extras above before replaying. Use `--window A` or `--window B` for one window. Allow roughly 6 to 10 CPU hours after download for development forecasts and both evaluation windows on a comparable four-thread machine. The original two-window evaluation took about 3.6 hours after development forecasts were prepared. Replay time depends on hardware and disk speed.
+
+The replay writes aggregate JSON and CSV under `outputs/horizon-both/` (or `outputs/horizon-A/` and `outputs/horizon-B/`). The tables give scaled point errors and margins, coverage, normalised width, interval score, pinball loss, Brier loss and the asymmetric-cost comparisons. The two calendar scales and the aggregate sample counts are included. The [study settings](src/scmd_routing/configs/horizon.json) specify the windows, maturity lags and model parameters.
+
 ## Repository structure
 
 - `src/scmd_routing/` contains input verification, panel construction, reference and routed forecasts, metrics, paired inference and the command-line interface.
 - `src/scmd_routing/configs/` contains the frozen model revision, file digests, windows, coefficients, quota and inference settings.
-- `results/` contains paper-level aggregate metrics, paired comparisons and the mixed-vintage summary.
+- `results/` contains paper-level aggregate metrics, paired comparisons, the mixed-vintage summary and the longer-horizon tables.
 - `tests/` and `.github/workflows/tests.yml` contain the offline fixtures and Ubuntu test workflow.
 
 ## Citation and acknowledgements
 
-Cite Siripon Srihangpiboon et al., *Volume-based routing for monthly national hospital medicine issue forecasts in England*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff).
+Cite Siripon Srihangpiboon et al., *How far ahead can national hospital medicine issues be forecast in England? Reporting delays, forecast error and uncertainty*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff).
 
 We thank Khan, Tahsin and Mamun (2026) for publishing the SCMD benchmark and its reproducibility supplement. [Discover Artificial Intelligence](https://doi.org/10.1007/s44163-026-01956-z).
 

@@ -11,7 +11,7 @@ HISTORY_START = "201904"
 PAIR_KEY = ["year_month", "product_unit_key"]
 
 
-def origin_features(author, product_month, *, end):
+def origin_features(author, product_month, *, end, include_zero=False):
     """Build published features without attaching any future label or cohort mask."""
     if not product_month["year_month"].between(HISTORY_START, end).all():
         raise ValueError("Feature input contains a month outside the supplied history")
@@ -54,7 +54,7 @@ def origin_features(author, product_month, *, end):
         grouped["quantity"].shift().groupby(grid["product_unit_key"])
         .rolling(3, min_periods=1).mean().droplevel(0).fillna(0)
     )
-    return grid.loc[grid["quantity"].gt(0)].copy()
+    return grid if include_zero else grid.loc[grid["quantity"].gt(0)].copy()
 
 
 def trust_quantities(raw, months, *, end):

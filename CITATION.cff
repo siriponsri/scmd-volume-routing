@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use this software, please cite the repository and the manuscript in preparation.
-title: Volume-based routing for monthly national hospital medicine issue forecasts in England
+title: Forecast horizons, prediction intervals and volume routing for national hospital medicine issues in England
 type: software
 authors:
   - given-names: Siripon
@@ -8,10 +8,10 @@ authors:
     orcid: https://orcid.org/0009-0001-0611-5568
 repository-code: https://github.com/siriponsri/scmd-volume-routing
 license: Apache-2.0
-version: 0.1.0
+version: 1.0.0
 preferred-citation:
   type: unpublished
-  title: Volume-based routing for monthly national hospital medicine issue forecasts in England
+  title: "How far ahead can national hospital medicine issues be forecast in England? Reporting delays, forecast error and uncertainty"
   authors:
     - given-names: Siripon
       family-names: Srihangpiboon

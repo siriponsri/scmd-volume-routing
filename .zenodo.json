@@ -1,0 +1,15 @@
+{
+  "title": "Forecast horizons, prediction intervals and volume routing for national hospital medicine issues in England: reproducibility package",
+  "upload_type": "software",
+  "description": "Code, frozen settings and aggregate results for a study of national hospital medicine issues in England using NHSBSA Secondary Care Medicines Data (SCMD). It reproduces a short-horizon benchmark of a volume-routed forecast against published reference methods, and a longer-horizon evaluation of Chronos-2 against last-month naive, seasonal naive and damped trend benchmarks with horizon-specific prediction intervals, an annual persistence probability and asymmetric-cost results. Public inputs are downloaded and verified on demand.",
+  "creators": [
+    {
+      "name": "Srihangpiboon, Siripon",
+      "affiliation": "School of Information Technology, King Mongkut's Institute of Technology Ladkrabang",
+      "orcid": "0009-0001-0611-5568"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["forecasting", "hospital medicines", "NHS", "SCMD", "Chronos-2", "prediction intervals", "reproducibility"],
+  "access_right": "open"
+}
