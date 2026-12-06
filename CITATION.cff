@@ -9,6 +9,8 @@ authors:
 repository-code: https://github.com/siriponsri/scmd-volume-routing
 license: Apache-2.0
 version: 1.0.0
+doi: 10.5281/zenodo.24882902
+date-released: 2026-12-06
 preferred-citation:
   type: unpublished
   title: "How far ahead can national hospital medicine issues be forecast in England? Reporting delays, forecast error and uncertainty"

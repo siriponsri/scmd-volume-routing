@@ -10,6 +10,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License Apache-2.0"></a>
   <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.12-blue" alt="Python 3.12"></a>
   <a href="https://github.com/siriponsri/scmd-volume-routing/actions/workflows/tests.yml"><img src="https://github.com/siriponsri/scmd-volume-routing/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <a href="https://doi.org/10.5281/zenodo.24882902"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24882902.svg" alt="DOI 10.5281/zenodo.24882902"></a>
   <img src="https://img.shields.io/badge/status-manuscript%20in%20preparation-orange" alt="Status: manuscript in preparation">
 </p>
 
@@ -113,7 +114,7 @@ The replay writes aggregate JSON and CSV under `outputs/horizon-both/` (or `outp
 
 ## Citation and acknowledgements
 
-Cite Siripon Srihangpiboon et al., *How far ahead can national hospital medicine issues be forecast in England? Reporting delays, forecast error and uncertainty*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff).
+Cite Siripon Srihangpiboon et al., *How far ahead can national hospital medicine issues be forecast in England? Reporting delays, forecast error and uncertainty*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff). Archived release v1.0.0: [10.5281/zenodo.24882903](https://doi.org/10.5281/zenodo.24882903); all versions: [10.5281/zenodo.24882902](https://doi.org/10.5281/zenodo.24882902).
 
 We thank Khan, Tahsin and Mamun (2026) for publishing the SCMD benchmark and its reproducibility supplement. [Discover Artificial Intelligence](https://doi.org/10.1007/s44163-026-01956-z).
 
