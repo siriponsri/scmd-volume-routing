@@ -114,7 +114,7 @@ The replay writes aggregate JSON and CSV under `outputs/horizon-both/` (or `outp
 
 ## Citation and acknowledgements
 
-Cite Siripon Srihangpiboon et al., *Forecasting national hospital medicine issues in England under reporting delays*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff). Archived release v1.0.0: [10.5281/zenodo.24882903](https://doi.org/10.5281/zenodo.24882903); all versions: [10.5281/zenodo.24882902](https://doi.org/10.5281/zenodo.24882902).
+Cite Siripon Srihangpiboon et al., *Forecast accuracy and prediction intervals for national hospital medicine issues in England with delayed data*, manuscript in preparation. The software citation and ORCID are in [CITATION.cff](CITATION.cff). Archived release v1.0.0: [10.5281/zenodo.24882903](https://doi.org/10.5281/zenodo.24882903); all versions: [10.5281/zenodo.24882902](https://doi.org/10.5281/zenodo.24882902).
 
 We thank Khan, Tahsin and Mamun (2026) for publishing the SCMD benchmark and its reproducibility supplement. [Discover Artificial Intelligence](https://doi.org/10.1007/s44163-026-01956-z).
 
